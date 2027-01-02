@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="14 20 518 494" fill="none" stroke-linejoin="round" stroke-linecap="round">
+  <line x1="101" y1="44" x2="101" y2="408" stroke="#1f4f96" stroke-width="3" stroke-dasharray="13 9" stroke-linecap="butt"/>
+  <line x1="101" y1="44" x2="190" y2="44" stroke="#1f4f96" stroke-width="3" stroke-dasharray="13 9" stroke-linecap="butt"/>
+  <line x1="101" y1="89" x2="186" y2="89" stroke="#5f83b8" stroke-width="2.2" stroke-dasharray="13 9" stroke-linecap="butt"/>
+  <line x1="101" y1="163" x2="172" y2="163" stroke="#5f83b8" stroke-width="2.2" stroke-dasharray="13 9" stroke-linecap="butt"/>
+  <line x1="101" y1="239" x2="158" y2="239" stroke="#5f83b8" stroke-width="2.2" stroke-dasharray="13 9" stroke-linecap="butt"/>
+  <line x1="101" y1="321" x2="142" y2="321" stroke="#5f83b8" stroke-width="2.2" stroke-dasharray="13 9" stroke-linecap="butt"/>
+  <polygon points="424,66 442,66 398,405 378,405" fill="#7d9fd0" stroke="#1f4f96" stroke-width="2.4"/>
+  <polygon points="188,62 208,58 157,405 135,405" fill="#a9c1e4" stroke="#1f4f96" stroke-width="2.4"/>
+  <polygon points="187,67 237,50 484,65 440,80" fill="#7d9fd0" stroke="#1f4f96" stroke-width="1.8"/>
+  <polygon points="171,162 221,145 468,160 424,175" fill="#7d9fd0" stroke="#1f4f96" stroke-width="1.8"/>
+  <polygon points="156,254 206,237 453,252 409,267" fill="#7d9fd0" stroke="#1f4f96" stroke-width="1.8"/>
+  <polygon points="140,344 190,327 437,342 393,357" fill="#7d9fd0" stroke="#1f4f96" stroke-width="1.8"/>
+  <polygon points="338,56 360,58 306,405 284,405" fill="#d5e2f5" stroke="#1f4f96" stroke-width="2.4"/>
+  <polygon points="450,64 473,66 430,405 408,405" fill="#d5e2f5" stroke="#1f4f96" stroke-width="2.4"/>
+  <polygon points="240,124 334,60 344,62 341,78 262,126" fill="#86e0a6" stroke="#23965a" stroke-width="2.4"/>
+  <polygon points="224,219 318,155 328,157 325,173 246,221" fill="#86e0a6" stroke="#23965a" stroke-width="2.4"/>
+  <polygon points="209,311 303,247 313,249 310,265 231,313" fill="#86e0a6" stroke="#23965a" stroke-width="2.4"/>
+  <polygon points="225,48 247,50 192,405 170,405" fill="#edf3fc" stroke="#1f4f96" stroke-width="2.4"/>
+  <polygon points="185,47 237,28 237,50 185,68" fill="#a9c1e4" stroke="#1f4f96" stroke-width="2.4"/>
+  <polygon points="237,28 488,44 485,66 237,50" fill="#d5e2f5" stroke="#1f4f96" stroke-width="2.4"/>
+  <polygon points="169,142 221,123 221,145 169,163" fill="#a9c1e4" stroke="#1f4f96" stroke-width="2.4"/>
+  <polygon points="221,123 472,139 469,161 221,145" fill="#d5e2f5" stroke="#1f4f96" stroke-width="2.4"/>
+  <polygon points="154,234 206,215 206,237 154,255" fill="#a9c1e4" stroke="#1f4f96" stroke-width="2.4"/>
+  <polygon points="206,215 457,231 454,253 206,237" fill="#d5e2f5" stroke="#1f4f96" stroke-width="2.4"/>
+  <polygon points="138,324 190,305 190,327 138,345" fill="#a9c1e4" stroke="#1f4f96" stroke-width="2.4"/>
+  <polygon points="190,305 441,321 438,343 190,327" fill="#d5e2f5" stroke="#1f4f96" stroke-width="2.4"/>
+  <polygon points="100,403 438,403 438,413 100,413" fill="#a9c1e4" stroke="#1f4f96" stroke-width="2.4"/>
+  <clipPath id="g"><path d="M22,414 H523 V452 H22 Z"/></clipPath>
+  <path d="M-10,454 l36,-42 M5,454 l36,-42 M20,454 l36,-42 M35,454 l36,-42 M50,454 l36,-42 M65,454 l36,-42 M80,454 l36,-42 M95,454 l36,-42 M110,454 l36,-42 M125,454 l36,-42 M140,454 l36,-42 M155,454 l36,-42 M170,454 l36,-42 M185,454 l36,-42 M200,454 l36,-42 M215,454 l36,-42 M230,454 l36,-42 M245,454 l36,-42 M260,454 l36,-42 M275,454 l36,-42 M290,454 l36,-42 M305,454 l36,-42 M320,454 l36,-42 M335,454 l36,-42 M350,454 l36,-42 M365,454 l36,-42 M380,454 l36,-42 M395,454 l36,-42 M410,454 l36,-42 M425,454 l36,-42 M440,454 l36,-42 M455,454 l36,-42 M470,454 l36,-42 M485,454 l36,-42 M500,454 l36,-42 M515,454 l36,-42" stroke="#8ba9d4" stroke-width="2.4" clip-path="url(#g)"/>
+  <line x1="22" y1="413" x2="523" y2="413" stroke="#1f4f96" stroke-width="4" />
+  <path d="M70,484 L106,461 V476 H189 V492 H106 V507 Z M487,484 L451,461 V476 H369 V492 H451 V507 Z" fill="#2dba6c"/>
+</svg>
